@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Bagian yang berisi informasi dasar tentang dokumen dan pengaturan awal -->
+    <meta charset="UTF-8"> <!-- Mengatur encoding teks agar mendukung banyak karakter -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsif untuk perangkat mobile -->
+    <title>Zahyr Biography</title> <!-- Judul tab browser -->
+    <link rel="icon" type="image/jpg" href="res/logo.jpg">
+
+    
+
+    <!-- Menghubungkan file CSS eksternal -->
+    <link rel="stylesheet" href="style.css"> <!-- Kamu bisa edit style.css untuk improvisasi -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+    <!-- BAGIAN HEADER / JUDUL HALAMAN -->
+    <header>
+        <h1><!-- Judul utama di halaman -->
+        Zahyr Biography</h1>
+        <p><!-- Subjudul atau deskripsi singkat -->
+        Halo, Selamat datang di Website Zahyr!</p>
+    </header>
+
+    <!-- BAGIAN PROFIL UTAMA -->
+    <section id="profile">
+        <h2><!-- Judul bagian -->
+        Tentang Zahyr</h2>
+
+        <!-- Foto profil -->
+        <img src="res/logo.jpg" alt="Foto Zahyr" class="profile-img"> <!-- Ganti your-photo.jpg sesuai foto kamu -->
+
+        <!-- Deskripsi atau biodata -->
+        <p>
+            <!-- Kamu bisa improvisasi isi deskripsi di sini -->
+            Zahyr adalah seorang pelajar yang suka belajar hal baru, terutama dalam dunia teknologi, seni, dan pemrograman.
+            Website ini dibuat untuk menampilkan informasi dasar mengenai identitas, hobi, dan perjalanan singkat hidupnya.
+        </p>
+    </section>
+
+    <!-- BAGIAN INFORMASI DETAIL -->
+    <section id="details">
+        <h2>Informasi Diri</h2>
+
+        <!-- List informasi yang bisa kamu edit / tambah -->
+        <ul>
+            <li><strong>Nama Lengkap:</strong> Arrafi Zahir Burhanuddin</li>
+            <li><strong>Tanggal Lahir:</strong> 14/10/2008</li>
+            <li><strong>Hobi:</strong> Desain, Menggambar, Olahraga</li>
+            <li><strong>Kota Asal:</strong> Surabaya</li>
+        </ul>
+    </section>
+
+    <!-- BAGIAN KONTAK -->
+    <section id="contact">
+        <h2>Kontak</h2>
+        <p><!-- Penjelasan kontak -->
+        Hubungi saya melalui platform berikut:</p>
+
+        <ul class="social-links">
+    <li><a href="https://instagram.com/arrfizahir"><i class="fab fa-instagram instagram"></i></a></li>
+    <li><a href="https://youtube.com/@arrfzhrb9666"><i class="fab fa-youtube youtube"></i></a></li>
+    <li><a href="https://wa.me/6289522144555/?text=Haloo Arrafi"><i class="fab fa-whatsapp email"></i></a></li>
+</ul>
+
+
+    </section>
+
+    <section id="controls">
+    <h2>Kontrol Website</h2>
+
+    <button onclick="toggleTheme()">Toggle Dark Mode</button>
+    <button onclick="togglePhoto()">Sembunyikan / Tampilkan Foto</button>
+    <button onclick="randomAccent()">Random Accent Color</button>
+    <button onclick="goToSection('profile')">Ke Bagian Profil</button>
+    <button id="greet-open" class="btn">Say Hello</button>
+
+</section>
+
+<!-- Modal standar (disembunyikan default) -->
+<div id="greet-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="greet-title">
+  <div class="modal-backdrop" data-close="true"></div>
+
+  <div class="modal-panel" role="document">
+    <button class="modal-close" aria-label="Close modal" data-close="true">&times;</button>
+
+    <h2 id="greet-title">Halo! 👋</h2>
+    <p class="sapaan">Selamat datang di website Zahyr. Semoga harimu menyenangkan!</p>
+
+    <div class="modal-actions">
+      <!-- <button id="greet-ok" class="btn primary">Sapa Kembali</button> -->
+      <button class="btn" data-close="true">Tutup</button>
+    </div>
+  </div>
+</div>
+
+
+    <!-- BAGIAN FOOTER -->
+    <footer>
+        <p><!-- Informasi footer -->
+        © 2025 Zahyr Biography Website</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
